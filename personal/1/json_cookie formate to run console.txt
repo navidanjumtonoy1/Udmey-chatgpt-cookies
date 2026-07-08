@@ -1,0 +1,20 @@
+let rawCookies = `ud_cache_version=1; __cf_bm=PRbC3TxShEor03E7CPqtCDqE7zTxpr88nYTAyqICLLk-1780310504.9887314-1.0.1.1-Zatm7mivfW8RqWlCcV8GEujALINO.K7T2o08K5WcQ8nyZvbtABfbTh9e09eh57rPLbxjlnGH73HJSI4TELrve7Sd2QKKmHdRXBKSA05I3ZX7EVEp8rcb3k61fGL5SPXO; access_token="gXBOLKXa/sDFBwdZGwr3QULkzdeUFThm2OfEmBNu6i8:yfhmCM7xMGtk8cxnpGgrRmXf45gayMBhFnGojcJ66oA"; IR_PI=a55e864e-d9ec-11f0-961a-8f79c001fb53%7C1766137008970; ud_cache_user=337626487; ud_cache_price_country=BD; csrftoken=Rcfs2lB6KYONcbG5m8bpKBLUMyexFfXl; ud_country_code=BD; client_id=bd2565cb7b0c313f5e9bae44961e8db2; brwsr=a55e864e-d9ec-11f0-961a-8f79c001fb53; ud_cache_release=043dce3955fff5b2e21d; __udmy_2_v57r=a349cf28772f4a6c8b7ae586fa84c851; dj_session_id=e1zoy692mtw9g0i1vorta2nu1kpmbskj; eventing_session_id=NDExYTY4NzMtMjYyZi00MG-1780312376717; ud_cache_brand=469479BDen_US; ud_cache_device=None; ud_cache_language=en; ud_cache_logged_in=1; ud_cache_marketplace_country=BD; ud_user_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzM3NjI2NDg3LCJlbWFpbCI6ImF5YW4ucmVobWFuLmdwLnQxMUBnbWFpbC5jb20iLCJpc19zdXBlcnVzZXIiOmZhbHNlLCJncm91cF9pZHMiOltdfQ.9cGJxiAfxuVEFaiukBvfWe62BVyGbqwab9IRm5xRVFg
+`;
+
+let cleanCookies = rawCookies.replace(/\r?\n|\r/g, "");
+
+let jsonArray = cleanCookies.split("; ").map(cookie => {
+    let parts = cookie.split("=");
+    let name = parts.shift().trim();
+    let value = parts.join("=").trim();
+    return {
+        "domain": ".udemy.com",
+        "name": name,
+        "value": value,
+        "path": "/",
+        "secure": true
+    };
+}).filter(c => c.name !== "");
+
+copy(JSON.stringify(jsonArray, null, 2));
+alert("Cookie-Editor এর জন্য JSON কপি হয়েছে!");

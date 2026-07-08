@@ -1,0 +1,478 @@
+[
+  {
+    "domain": ".udemy.com",
+    "name": "ab.storage.userId.5cefca91-d218-4b04-8bdd-c8876ec1908d",
+    "value": "%7B%22g%22%3A%22336892920%22%2C%22c%22%3A1778905698594%2C%22l%22%3A1780817618892%7D",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "blisspoint_fpc",
+    "value": "2d956ee7-a4b1-4fc7-b645-9680e99eb36a",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_language",
+    "value": "en",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_version",
+    "value": "1",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "AMP_7269f546a4",
+    "value": "JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjIyM2M2ODI3My02ZmI3LTRkMDAtOWZiYS05ODJiMjQ2OWM1NDUlMjIlMkMlMjJ1c2VySWQlMjIlM0EzMzY4OTI5MjAlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzgwODE3NjE1Mzc5JTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlMkMlMjJsYXN0RXZlbnRUaW1lJTIyJTNBMTc4MDgxNzc1NDExMyUyQyUyMmxhc3RFdmVudElkJTIyJTNBMjczJTJDJTIycGFnZUNvdW50ZXIlMjIlM0EyJTJDJTIyY29va2llRG9tYWluJTIyJTNBJTIyLnVkZW15LmNvbSUyMiU3RA==",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "_gcl_au",
+    "value": "1.1.864903581.1777873354.1738164254.1780812702.1780812717",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ki_r",
+    "value": "",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "dj_session_id",
+    "value": "odpce57uid6m76jojwk3p85wc3wxktox",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "__cf_bm",
+    "value": "Bip3VDs21QuIl9c8BwiWpESI6zDHnw2bsiUxy3s1Qlc-1780817621.4940715-1.0.1.1-a5_Od.z957FF76f8oIAUPnYvo75hFnBYh_JN5F5x.rR2g5oiP_HzieG8cGbpqfNkCLAAOuJyBDoJSt6pTaD_V8rprzkculatBBXY953gNSJvChfvgSK25NZ.0y4k411J",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "client_id",
+    "value": "bd2565cb7b0c313f5e9bae44961e8db2",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_version",
+    "value": "1",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "dwnjrn",
+    "value": "789465445b1a50172ffca7d531e8e421400cdc44d398a21df8e435f7d3c30aeb",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_release",
+    "value": "8277e14a76108dd396a2",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "_uetsid",
+    "value": "be2dce80623711f19ec207b2dd01d08e|1g2fxyi|2|g6p|0|2349",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "AMP_MKTG_5a3d2e29ec",
+    "value": "JTdCJTdE",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "IR_PI",
+    "value": "0db41ba8-477c-11f1-b356-9100cb1945b7%7C1780808891304",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_marketplace_country",
+    "value": "BD",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ab.storage.sessionId.5cefca91-d218-4b04-8bdd-c8876ec1908d",
+    "value": "%7B%22g%22%3A%22cb678c97-5e13-e804-2b7c-eed173e63935%22%2C%22e%22%3A1780819455029%2C%22c%22%3A1780817618891%2C%22l%22%3A1780817655029%7D",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "AMP_f353e4295f",
+    "value": "JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJhMGI4M2I3MC1kNDQxLTQ5NDMtODg0Ny0yYTMwY2Y4ZjNiMWMlMjIlMkMlMjJ1c2VySWQlMjIlM0EzMzY4OTI5MjAlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzgwODE3NjE1MjIyJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlMkMlMjJsYXN0RXZlbnRUaW1lJTIyJTNBMTc4MDgxNzY2MjMwNyUyQyUyMmxhc3RFdmVudElkJTIyJTNBNzElMkMlMjJwYWdlQ291bnRlciUyMiUzQTAlMkMlMjJjb29raWVEb21haW4lMjIlM0ElMjIudWRlbXkuY29tJTIyJTdE",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_last_auth_information",
+    "value": "\"{\\\"backend\\\": \\\"udemy-passwordless\\\"\\054 \\\"suggested_user_email\\\": \\\"cowboy51@ntspace.shop\\\"\\054 \\\"suggested_user_name\\\": \\\"Ahmed\\\"\\054 \\\"suggested_user_avatar\\\": \\\"https://img-c.udemycdn.com/user/50x50/anonymous_3.png\\\"\\054 \\\"suggested_user_phone_number\\\": null}:1wW6jm:xap1rZlmodxvYJCMjxDr91NkBX3ySazYy2T5ypGo_XU\"",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_locale",
+    "value": "en_US",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ab.storage.deviceId.5cefca91-d218-4b04-8bdd-c8876ec1908d",
+    "value": "%7B%22g%22%3A%2230bcb39b-10f1-a837-7bb3-e309eb26b4fe%22%2C%22c%22%3A1777790162747%2C%22l%22%3A1780817618892%7D",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_firstvisit",
+    "value": "2026-06-07T06:11:28.047338+00:00:1wW6jI:v6rAo8oV7A-WHj6UnzWLSXv9YyVwwud-A6R84ua6Kbo",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_price_country",
+    "value": "PK",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_brand",
+    "value": "BDen_US",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_country_code",
+    "value": "BD",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_campaign_code",
+    "value": "PMNVD2525",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "access_token",
+    "value": "TMysS3ZYIcAlQM+bmcjMnXUEVNC2IiW64LoiILoAliU:qxYeM9s7tr+yaposY7dnmSaWRTH3Tg1EQrnjrLesmq4",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_logged_in",
+    "value": "1",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_marketplace_country",
+    "value": "PK",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_device",
+    "value": "None",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_user",
+    "value": "336892920",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "brwsr",
+    "value": "0db41ba8-477c-11f1-b356-9100cb1945b7",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "__ssid",
+    "value": "26d8034b-e51a-467a-84a3-bfe5cd6e7142",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "__udmy_2_v57r",
+    "value": "7dac88e88fcf41099ac34e70e52a2e65",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "_fbp",
+    "value": "fb.1.1777873355216.291921404359583345",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "_ga",
+    "value": "GA1.2.728593750.1777790145",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "_ga_7YMFEFLR6Q",
+    "value": "GS2.1.s1780812693$o39$g1$t1780812730$j23$l0$h0",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "_gid",
+    "value": "GA1.2.987966250.1780812689",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "_twpid",
+    "value": "tw.1777873355279.92500634718137716",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "_uetvid",
+    "value": "0d732bc0477c11f1ace6d17994d2edbe|a28yb7|1780812700017|1|1|bat.bing.com/p/insights/c/j",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "_yjsu_yjad",
+    "value": "1777873356.25c2f8b5-4c66-4020-a692-a9f7d8861c44",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "AMP_5a3d2e29ec",
+    "value": "JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjIyYjYwOTU0NC03OWI5LTQ5ODgtOTRhMy0xMmE3ODBiOGFjN2UlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjI3ZGFjODhlODhmY2Y0MTA5OWFjMzRlNzBlNTJhMmU2NSUyMiUyQyUyMnNlc3Npb25JZCUyMiUzQTE3ODA4MTI2OTExODQlMkMlMjJvcHRPdXQlMjIlM0FmYWxzZSUyQyUyMmxhc3RFdmVudFRpbWUlMjIlM0ExNzgwODEyNzE3OTcwJTJDJTIybGFzdEV2ZW50SWQlMjIlM0EyOTElMkMlMjJwYWdlQ291bnRlciUyMiUzQTElN0Q=",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "AMP_MKTG_f353e4295f",
+    "value": "JTdCJTdE",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "csrftoken",
+    "value": "ZSWUEFv6Fh1NfKJ84kgFbaJY2dER7KaI",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "dwndvc",
+    "value": "847178646c582b2e5d1705f448e1645cca95d9076df48c9aba2c24240f864244",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "eventing_session_id",
+    "value": "NjIwZDYzMzQtMTVjNi00ZG-1780819554110",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "evi",
+    "value": "\"3@ihm7-6Ite1Vmf6ITbN1F21B75XXusLrljCH4odbiqlRzU68DK47DlnNe\"",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "evi",
+    "value": "\"3@_CwhjPndThP4_colXRd5pSE3GkRFBWmQ2vRZhNxSbzpYddAVVoUW5-s-\"",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "FPAU",
+    "value": "1.2.1310095372.1777873355",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "g_state",
+    "value": "{\"i_l\":0,\"i_ll\":1780812691003,\"i_b\":\"BOXQ/z72e1pb+SHpdrLRS7B9vq+rZKbkNT1irPNPH6A\",\"i_e\":{\"enable_itp_optimization\":0},\"i_et\":1780812689084}",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "IR_39854",
+    "value": "1780812697178%7C6445831%7C1780812697178%7C%7C",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "IR_gbd",
+    "value": "udemy.com",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "irtps",
+    "value": "1",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ki_t",
+    "value": "1780812700644%3B1780812700644%3B1780812700644%3B1%3B1",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "OptanonConsent",
+    "value": "isGpcEnabled=0&datestamp=Sun+Jun+07+2026+13%3A34%3A15+GMT%2B0600+(Bangladesh+Standard+Time)&version=202509.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=1322182d-d442-49a3-a816-2b856ff44217&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0003%3A1%2CC0004%3A1%2CC0005%3A1%2CC0002%3A1%2CC0001%3A1&AwaitingReconsent=false",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_brand",
+    "value": "PKen_US",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_campaign_code",
+    "value": "PMNVD2525",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_device",
+    "value": "None",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_language",
+    "value": "en",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_logged_in",
+    "value": "1",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_price_country",
+    "value": "PK",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_release",
+    "value": "8277e14a76108dd396a2",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_cache_user",
+    "value": "336892920",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_locale",
+    "value": "en_US",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_rule_vars",
+    "value": "eJx9jcsKwyAURH8luG0bruah8VsCcmuuqTRUqiabkH-v0Ba6KsxqmDNnZxnjTJkms_nkc4haTmiVIqWcdS2HYUDbtCSBOoGC-k7bEO6emK7YPjLnY8pv1kyYaSz9yASI_gIlsoJec65FV7eSK-hOABpgZOeyWrCgOaz2ZnJE57w1KazRktkwerwun7cQZ3x4-wNFeq6U_hhFSc2bQarmazzY8QIKWkhJ:1wW6k0:HMaNbnw6AOhVC4PK5E1DjbInHiI5lSDg2SYqiWApEc4",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_rule_vars",
+    "value": "\"eJx1jcsKgzAURH9Fsm0r15iX-RYh3MYbGyoNjdGN-O8V2kI3hVkNc-ZsrGAeqdDg1jjHkrLVA3pjyJjgg2ig69C3gjSQ5MhJSetTukditmJbz0LMc3mzbsBC_dH3jANXFziiK1C2aSyXtdCNAXkCsAA9Ox-rCQ-0pMXfXMkYQvRuTkv25FbMEa_T5y3lER_R_0CZngvN_4zatsqCrEFKLeBr3Nn-AgqZSEg=:1wW83B:iGR8QRTZ8g9vmuEER7FSeJLBKWkOBZNOsd8d2hgmh-w\"",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "domain": ".udemy.com",
+    "name": "ud_user_jwt",
+    "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzM2ODkyOTIwLCJlbWFpbCI6ImNvd2JveTUxQG50c3BhY2Uuc2hvcCIsImlzX3N1cGVydXNlciI6ZmFsc2UsImdyb3VwX2lkcyI6W119.k-YFSgXkVg3wSPTd2yo7qWw1MsxRw9DSWx3vReAKm1c",
+    "path": "/",
+    "secure": true
+  }
+]

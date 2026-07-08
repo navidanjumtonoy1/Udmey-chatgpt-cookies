@@ -1,0 +1,19 @@
+let rawText = prompt("আপনার বিশাল কুকি টেক্সটটি নিচের বক্সে পেস্ট করে OK চাপুন:");
+
+if (rawText) {
+    let jsonArray = rawText.replace(/\r?\n|\r/g, "").split("; ").map(c => {
+        let p = c.split("=");
+        return { 
+            "domain": ".udemy.com", 
+            "name": p.shift().trim(), 
+            "value": p.join("=").trim(), 
+            "path": "/", 
+            "secure": true 
+        };
+    }).filter(c => c.name !== "");
+    
+    copy(JSON.stringify(jsonArray, null, 2));
+    alert("Cookie-Editor এর জন্য JSON কপি হয়েছে! এবার নোটপ্যাডে পেস্ট করুন।");
+} else {
+    alert("আপনি কোনো কোড পেস্ট করেননি, আবার চেষ্টা করুন!");
+}
